@@ -11,7 +11,7 @@ import { Poppins } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'Bee | Timeless Apparel',
+  title: 'Bee Life',
   description: 'Bee is your destination for curated, high-quality, and intentional clothing designed for comfort and elegance.',
   openGraph: {
     "title": "Bee | Timeless Apparel",
